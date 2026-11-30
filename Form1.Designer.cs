@@ -190,8 +190,8 @@ namespace highlight_recolour
             this.Controls.Add(this.textBox2);
             this.Controls.Add(this.textBox1);
             this.Controls.Add(this.colorWheel1);
-            this.Name = "Form1";
-            this.Text = "Form1";
+            this.Name = "highlight recolour";
+            this.Text = "highlight recolour";
             this.ResumeLayout(false);
             this.PerformLayout();
 
