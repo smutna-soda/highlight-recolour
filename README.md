@@ -8,7 +8,7 @@
 
 ## AI 
 
-AI was used to help fix two minor errors, as well as to prepare recommendations for working with the registry/ In addition to providing consultation, I wrote 100% of the code myself.
+AI was used to help fix two minor errors, as well as to prepare recommendations for working with the registry. In addition to providing consultation, I wrote 100% of the code myself.
 
 
 
